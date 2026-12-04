@@ -1,3 +1,8 @@
+## 0.1.9 (2026-12-03)
+
+### Bug Fixes
+* Artists who reach a farm only through queue or fleet membership now see that farm in the submitter. Previously their farm list was empty. The fix comes from raising the minimum deadline dependency to 0.60.12. (`57a065a`)
+* When VRED can't check out a license, the error now explains the cause, tells you what to check for your bring-your-own-license (BYOL) setup, and links to the documentation. Previously it only said "License error detected". (#161)
 ## 0.1.8 (2026-09-23)
 
 ### Bug Fixes
